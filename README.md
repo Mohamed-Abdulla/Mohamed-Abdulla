@@ -96,9 +96,6 @@ Backend APIs and Next.js features, a Kanban-style timesheet system, and a websit
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mohamed-Abdulla&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Abdulla&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Mohamed-Abdulla&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
