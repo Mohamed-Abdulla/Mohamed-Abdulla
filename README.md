@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mohamed%20Abdulla&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Full%20Stack%20Software%20Engineer%20%C2%B7%20AI-Native%20Engineering&descSize=18&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mohamed%20Abdulla&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer%20%C2%B7%20Product%20Reliability%20%26%20End-to-End%20Delivery&descSize=16&descAlignY=58" width="100%" alt="header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=4+years+shipping+production+systems;Backend+%C2%B7+IAM+%C2%B7+Event-driven+%C2%B7+Mobile;2+apps+live+on+App+Store+%26+Google+Play;Idea+%E2%86%92+Spec+%E2%86%92+Production)](https://mohamedabdulla.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=4+years+remote+at+an+Australian+tech+company;Backend+%C2%B7+IAM+%C2%B7+Event-driven+%C2%B7+Mobile;Client-Facing+Ownership+%C2%B7+Production+Systems;Idea+%E2%86%92+Spec+%E2%86%92+Production)](https://mohamedabdulla.vercel.app)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mohamedabdulla.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamedabdulla.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-View-111827?style=for-the-badge&logo=readme&logoColor=white)](https://mohamedabdulla.vercel.app/resume)
@@ -16,24 +16,24 @@
 
 ## 👋 About me
 
-Senior Full Stack Software Engineer with **4 years** of remote experience designing, securing and operating production systems for thousands of active users. I own solutions end to end: **backend & API architecture, identity and access management, event-driven services, observability, enterprise integrations and cross-platform mobile apps**.
+Full Stack Software Engineer with **4 years** of remote experience at an Australian technology company, owning production systems across **backend APIs, identity and access management, event-driven services, observability, incident response, and cross-platform mobile apps**.
 
-I pair solid full stack fundamentals with **AI-native workflows** (agentic coding, context engineering, reusable agent rules and skills) and validate every AI-generated change against architecture, security and maintainability standards. I also turn business requirements into technical specs and implementation plans, and mentor engineers through code reviews.
+I use **Claude** and **Google Antigravity** daily with custom agent rules, skills, and **Graphify** codebase graphs to ship faster, while reviewing every AI-generated change against real architecture, security, and maintainability standards.
 
 ## 🚀 Highlights
 
 | | |
 |---|---|
-| 📱 **Shipped to the stores** | **VitaliT** and **ContractorSync** are live on the App Store and Google Play. VitaliT has **4K+ users** and 1.5+ years in production. |
-| 🔐 **Enterprise IAM** | Kong, Keycloak, OAuth2, OIDC, JWT, RBAC and HashiCorp Vault, plus encrypted payload handling across backend and frontend. |
-| 📊 **Observability** | Centralized logging, health checks and incident response with ELK, Filebeat and Uptime Kuma. |
-| ⚡ **Event-driven at scale** | Kafka and RabbitMQ workflows. Load-tested a Kafka pipeline to **40,000 records/sec**. |
-| 🤖 **AI-assisted delivery** | Agent rules, skills and Graphify knowledge graphs took a client project from an estimated **~6 months to ~8 weeks**, with engineering-led validation. |
+| ☁️ **Rapid Cloud Platform Delivery** | Architected and shipped a multi-cloud deployment platform (Terraform, AWS Organizations, OCI Ubuntu VMs with isolated per-project user namespaces) within **3 weeks** via AI-assisted workflows. |
+| 📱 **Production Mobile Scale** | Delivered a production **Wellness & Fitness App** (**4K+ users**, 1.5+ years live) and an enterprise **Workforce Attendance Platform** using Flutter (iOS & Android), FastAPI, and Oracle. |
+| 🔐 **Zero-Trust Security Architecture** | Implemented enterprise IAM and secrets management with Kong, Keycloak, OAuth2, OIDC, JWT, RBAC, HashiCorp Vault, AWS Secrets Manager, and encrypted payload exchange. |
+| 📊 **Production Reliability** | Built centralized observability, health checks, and incident response pipelines using ELK Stack, Filebeat, and Uptime Kuma. |
+| 🤖 **AI-Native Engineering Velocity** | Compressed an estimated **~6-month** client project scope to **~8 weeks** using reusable agent rules, skills, and Graphify codebase knowledge graphs with engineering-led validation. |
 
 ## 💼 Experience
 
-**Senior Software Engineer · [Colakin](https://colakin.com)** · Remote · 11/2022 – Present
-Lead backend and mobile architecture, security, and DevOps for client products, from pre-sales technical discovery through production delivery. I also run code reviews and mentor junior developers. Projects include VitaliT, ContractorSync, a financial claims platform with Xero integration, and the Next.js site for colakin.com.
+**Full Stack Software Engineer · Australian Technology Company** · Remote · 11/2022 – Present
+Own end-to-end architecture, security, and DevOps for client-facing production systems—from technical discovery through deployment. Projects include a Wellness & Fitness App (4K+ users), an enterprise Workforce Attendance Platform, a financial claims platform with Xero integration, and a Next.js marketing site.
 
 **Software Developer · Kasadsara Tech** · India · Part-time
 Backend APIs and Next.js features, a Kanban-style timesheet system, and a website remodel.
@@ -58,6 +58,9 @@ Backend APIs and Next.js features, a Kanban-style timesheet system, and a websit
 
 [![Backend & Frontend](https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,spring,graphql,prisma,nextjs,react,tailwind,flutter&perline=11)](https://skillicons.dev)
 
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+
 **Data & Messaging**
 
 [![Data](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,kafka,rabbitmq&perline=7)](https://skillicons.dev)
@@ -66,7 +69,7 @@ Backend APIs and Next.js features, a Kanban-style timesheet system, and a websit
 
 **Cloud & DevOps**
 
-[![DevOps](https://skillicons.dev/icons?i=docker,aws,nginx,linux,git,githubactions&perline=6)](https://skillicons.dev)
+[![DevOps](https://skillicons.dev/icons?i=terraform,docker,aws,cloudflare,nginx,linux,git,githubactions&perline=8)](https://skillicons.dev)
 ![OCI](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Docker Swarm](https://img.shields.io/badge/Docker_Swarm-2496ED?style=flat-square&logo=docker&logoColor=white)
 
@@ -75,6 +78,7 @@ Backend APIs and Next.js features, a Kanban-style timesheet system, and a websit
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 ![Kong](https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white)
 ![Vault](https://img.shields.io/badge/HashiCorp_Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
+![AWS Secrets Manager](https://img.shields.io/badge/AWS_Secrets_Manager-DD344C?style=flat-square&logo=amazonaws&logoColor=white)
 ![OAuth2/OIDC](https://img.shields.io/badge/OAuth2_%7C_OIDC_%7C_JWT_%7C_RBAC-111827?style=flat-square&logo=auth0&logoColor=white)
 ![Elastic](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
 ![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=flat-square&logo=uptimekuma&logoColor=black)
